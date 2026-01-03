@@ -1,0 +1,61 @@
+/node_modules
+/vendor
+
+# Laravel storage
+# /storage/*.key
+# /storage/app/*
+# !/storage/app/public
+# /storage/framework/*
+# /storage/logs/*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Compiled files
+# /public/storage
+# /public/hot
+# /public/mix-manifest.json
+
+# Cache & logs
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+
+# PHPUnit
+/.phpunit.cache
+/phpunit.xml
+
+# IDE & Editor
+/.idea
+/.vscode
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# npm / yarn
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Laravel Mix / Vite
+/public/build
+/public/css
+/public/js
+
+# Composer
+composer.phar
+
+# Homestead
+Homestead.yaml
+Homestead.json
+
+# Docker
+/docker-compose.override.yml
+
+# Laravel backup files
+*.bak
+*.log
